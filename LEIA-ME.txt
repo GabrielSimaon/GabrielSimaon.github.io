@@ -1,0 +1,28 @@
+GABRIEL SIMÃO CARNEIRO • PORTFÓLIO
+
+Extraia a pasta inteira e abra index.html no navegador. Não é preciso instalar nada.
+
+Use clique ou toque, setas e Enter. Esc fecha uma seção. O botão Efeito CRT alterna as linhas de TV.
+
+Os links externos precisam de internet.
+
+
+
+index.html contém textos, contatos, filtros e projetos.
+
+styles.css controla cores, fonte e tamanhos. script.js controla a navegação.
+
+assets/logos contém os seis símbolos dos projetos, GS e Posso Explicar.
+
+O menu usa a foto de Gabriel, os símbolos de cada projeto e as imagens dos vídeos.
+
+Para mudar a imagem central de Criativo, substitua assets/logos/posso-explicar.jpeg por outra imagem quadrada.
+
+Logos das linguagens de devicons/devicon (licença em assets/logos/Devicon-LICENSE.txt).
+
+Marca Etec adaptada de github.com/ILoveJva/Trabalho-Celia/blob/main/logo-etec.svg, sem o nome da unidade. Símbolo do IFSP redesenhado em vetor.
+
+Simão Memory é a fonte de títulos criada para este portfólio, inspirada nos consoles de 32 bits.
+
+Para publicar, envie index.html, styles.css, script.js e a pasta assets juntos.
+

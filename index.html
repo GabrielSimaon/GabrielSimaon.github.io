@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Gabriel Simão Carneiro — Portfólio</title>
+
+  <meta name="description" content="Portfólio de Gabriel Simão Carneiro — Estudante de Ciência da Computação no IFSP, Técnico em Informática pela ETEC, desenvolvedor web, ferramentas MIDI/IA e criador de stop motion 3D em massinha.">
+
+  <link rel="icon" href="assets/logos/gs.png">
+
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body class="stop-motion-on">
+
+  <div class="clay-grain" aria-hidden="true"></div>
+
+
+
+  <div class="dashboard-shell container">
+
+    <div class="system"><img src="assets/logos/gs.png" alt="GS"> PORTFÓLIO</div>
+
+    <header class="profile-bar">
+
+      <div class="profile-identity">
+
+        <div class="avatar-frame">
+
+          <img src="assets/gabriel-foto.png" alt="Foto de Gabriel Simão Carneiro" width="84" height="84">
+
+        </div>
+
+        <div class="profile-text">
+
+          <div class="profile-top-row">
+
+            <h1>Gabriel Simão Carneiro</h1>
+
+            <span class="clay-badge badge-green">Buscando Estágio</span>
+
+          </div>
+
+          <p class="profile-tagline">
+
+            Ciência da Computação (IFSP) · Técnico em Informática (ETEC) · Dev Web, MIDI/IA &amp; Stop Motion 3D
+
+          </p>
+
+        </div>
+
+      </div>
+
+
+
+      <div class="profile-actions">
+
+        <a href="https://github.com/GabrielSimaon" target="_blank" rel="noopener noreferrer" class="clay-btn btn-sm btn-white">GitHub</a>
+
+        <a href="https://www.linkedin.com/in/gabriel-carneiro-270008349/" target="_blank" rel="noopener noreferrer" class="clay-btn btn-sm btn-blue">LinkedIn</a>
+
+        <a href="https://instagram.com/gabriel_sima0" target="_blank" rel="noopener noreferrer" class="clay-btn btn-sm btn-white">@gabriel_sima0</a>
+
+        <button type="button" class="clay-toggle" id="motionToggle" aria-pressed="true" title="Alternar linhas de TV antiga">
+
+          <span class="toggle-dot" aria-hidden="true"></span>
+
+          <span>Efeito CRT</span>
+
+        </button>
+
+      </div>
+
+    </header>
+
+
+
+    
+
+    <main class="menu-stage" aria-label="Menu principal em blocos 3D">
+
+      <div class="slot">MENU PRINCIPAL <hr><span id="contador">02 / 07</span></div><div class="blocks-grid">
+
+        <!-- Block 1: Sobre Mim -->
+
+        <button type="button" class="menu-block block-blue" data-modal="modal-sobre">
+
+          <div class="block-face">
+
+            <div class="block-top">
+
+              <span class="block-num">01</span>
+
+              <span class="block-hint">Perfil</span>
+
+            </div>
+
+            <div class="block-visual">
+
+              <span class="art portrait"><img src="assets/gabriel-foto.png" alt="Gabriel Simão Carneiro"></span>
+
+            </div>
+
+            <div class="block-info">
+
+              <h2>Sobre Mim</h2>
+
+              <p>IFSP · ETEC · São João da Boa Vista</p>
+
+            </div>
+
+          </div>
+
+        </button>
+
+
+
+        <!-- Block 2: Projetos -->
+
+        <button type="button" class="menu-block block-orange" data-modal="modal-projetos">
+
+          <div class="block-face">
+
+            <div class="block-top">
+
+              <span class="block-num">02</span>
+
+              <span class="block-hint">6 projetos</span>
+
+            </div>
+
+            <div class="block-visual">
+
+              <span class="art collection"><img src="assets/logos/stop-motion.jpeg" alt="Vídeos Stop Motion"><img src="assets/logos/aurora.jpeg" alt="Aurora MIDI"><img src="assets/logos/mididream.jpeg" alt="MidiDream"><img src="assets/logos/acordes.jpeg" alt="ProjetoAcordes"><img src="assets/logos/drogatech.jpeg" alt="Drogatech"><img src="assets/logos/midi-ai.jpeg" alt="Midi_AI"></span>
+
+            </div>
+
+            <div class="block-info">
+
+              <h2>Projetos</h2>
+
+              <p>Web, Desktop MIDI, IA &amp; Stop Motion</p>
+
+            </div>
+
+          </div>
+
+        </button>
+
+
+
+        <!-- Block 3: Formação -->
+
+        <button type="button" class="menu-block block-green" data-modal="modal-formacao">
+
+          <div class="block-face">
+
+            <div class="block-top">
+
+              <span class="block-num">03</span>
+
+              <span class="block-hint">Trajetória</span>
+
+            </div>
+
+            <div class="block-visual">
+
+              <span class="art schools"><img src="assets/logos/ifsp.svg" alt="Instituto Federal de São Paulo"><img src="assets/logos/etec.svg" alt="Etec"></span>
+
+            </div>
+
+            <div class="block-info">
+
+              <h2>Formação</h2>
+
+              <p>IFSP (2025–2028) · ETEC (2022–2024)</p>
+
+            </div>
+
+          </div>
+
+        </button>
+
+
+
+        <!-- Block 4: Habilidades & Idiomas -->
+
+        <button type="button" class="menu-block block-yellow" data-modal="modal-habilidades">
+
+          <div class="block-face">
+
+            <div class="block-top">
+
+              <span class="block-num">04</span>
+
+              <span class="block-hint">5 idiomas</span>
+
+            </div>
+
+            <div class="block-visual">
+
+              <span class="art languages"><img src="assets/logos/c.svg" alt="C"><img src="assets/logos/python.svg" alt="Python"><img src="assets/logos/javascript.svg" alt="JavaScript"></span>
+
+            </div>
+
+            <div class="block-info">
+
+              <h2>Habilidades</h2>
+
+              <p>C, C++, Python, JS, PHP, Blender</p>
+
+            </div>
+
+          </div>
+
+        </button>
+
+
+
+        <!-- Block 5: Criativo & @possoexplicarr -->
+
+        <button type="button" class="menu-block block-wine" data-modal="modal-criativo">
+
+          <div class="block-face">
+
+            <div class="block-top">
+
+              <span class="block-num">05</span>
+
+              <span class="block-hint">Canal &amp; Vídeos</span>
+
+            </div>
+
+            <div class="block-visual">
+
+              <span class="art channel"><img src="assets/cena-brasil.png" alt="Como sobreviver no Brasil"><img src="assets/logos/posso-explicar.jpeg" alt="Posso Explicar?"><img src="assets/cena-obra.png" alt="Manual do Morcegamento"></span>
+
+            </div>
+
+            <div class="block-info">
+
+              <h2>Criativo</h2>
+
+              <p>@possoexplicarr · Stop Motion 3D</p>
+
+            </div>
+
+          </div>
+
+        </button>
+
+
+
+<button type="button" class="menu-block block-wine duo-menu" data-modal="modal-duo">
+ <div class="block-face">
+  <div class="block-top"><span class="block-num">06</span><span class="block-hint">Projeto musical</span></div>
+  <div class="block-visual"><span class="art duo-cover"><img src="assets/duo-show-1.jpg" alt="Gabriel e Rafael no Duo Gêmeos"></span></div>
+  <div class="block-info"><h2>Duo Gêmeos</h2><p>Música · @duo_gemeos</p></div>
+ </div>
+</button>
+
+<!-- Contato -->
+
+        <button type="button" class="menu-block block-blue-dark" data-modal="modal-contato">
+
+          <div class="block-face">
+
+            <div class="block-top">
+
+              <span class="block-num">07</span>
+
+              <span class="block-hint">Falar comigo</span>
+
+            </div>
+
+            <div class="block-visual">
+
+              <span class="art envelope"><img src="assets/logos/contato.svg" alt="E-mail"></span>
+
+            </div>
+
+            <div class="block-info">
+
+              <h2>Contato</h2>
+
+              <p>E-mail, LinkedIn, GitHub e Instagram</p>
+
+            </div>
+
+          </div>
+
+        </button>
+
+      </div>
+
+      <div class="diorama-pedestal" aria-hidden="true"></div>
+
+    </main>
+
+
+
+    <footer class="site-footer">
+
+      <span><kbd>+</kbd> Setas para navegar</span><span><kbd>↵</kbd> Enter para abrir</span><span><kbd>Esc</kbd> para voltar</span><small>© 2026 Gabriel Simão Carneiro</small>
+
+    </footer>
+
+  </div>
+
+
+
+  <!-- Clay Modal Overlay -->
+
+  <div class="clay-modal-backdrop" id="modalBackdrop" hidden>
+
+    <div class="clay-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+
+      <div class="modal-header" id="modalHeader">
+
+        <div class="modal-title-group">
+
+          <span class="modal-badge" id="modalBadge">01</span>
+
+          <h2 id="modalTitle">Título</h2>
+
+        </div>
+
+        <div class="modal-nav">
+
+          <button type="button" class="clay-btn btn-sm btn-white" id="prevModalBtn" aria-label="Bloco anterior">Anterior</button>
+
+          <button type="button" class="clay-btn btn-sm btn-white" id="nextModalBtn" aria-label="Próximo bloco">Próximo</button>
+
+          <button type="button" class="clay-btn btn-sm btn-orange" id="closeModalBtn" aria-label="Fechar">Fechar</button>
+
+        </div>
+
+      </div>
+
+
+
+      <div class="modal-body" id="modalBody"></div>
+
+    </div>
+
+  </div>
+
+
+
+  
+
+  <template id="modal-sobre">
+
+    <div class="modal-about-grid">
+
+      <div class="modal-photo-card">
+
+        <img src="assets/gabriel-foto.png" alt="Gabriel Simão Carneiro">
+
+        <p class="photo-caption">São João da Boa Vista, SP<br>Presencial · Híbrido · Remoto</p>
+
+      </div>
+
+      <div class="modal-about-text">
+
+        <p>
+
+          Sou estudante de <strong>Bacharelado em Ciências da Computação no IFSP</strong> (2025–2028) e formado como <strong>Técnico em Informática pela ETEC</strong> (2022–2024). Gosto de transformar ideias práticas em software funcional — seja em plataformas web educacionais, aplicativos desktop para músicos e karaokê ou pipelines automatizados com Python e Inteligência Artificial.
+
+        </p>
+
+        <p>
+
+          Fora da programação, uno minha paixão por música (canto e percussão) e direção criativa no projeto <strong>@possoexplicarr</strong>, produzindo vídeos verticais em <strong>stop motion 3D com estética de massinha</strong> no Blender. Estou em busca da minha primeira oportunidade de <strong>estágio em desenvolvimento</strong> para aprender, contribuir com código limpo e resolver problemas reais.
+
+        </p>
+
+        <div class="stats-grid">
+
+          <div class="clay-stat stat-blue"><strong>IFSP · 2025–2028</strong><span>Ciência da Computação</span></div>
+
+          <div class="clay-stat stat-green"><strong>ETEC · 2022–2024</strong><span>Técnico em Informática</span></div>
+
+          <div class="clay-stat stat-orange"><strong>6 Projetos</strong><span>Web, Desktop, IA &amp; 3D</span></div>
+
+          <div class="clay-stat stat-yellow"><strong>5 Idiomas</strong><span>PT, EN, ES, FR, IT</span></div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </template>
+
+
+
+  <template id="modal-projetos">
+
+    <div class="filter-bar" role="tablist" aria-label="Filtrar projetos por categoria">
+
+      <button type="button" class="clay-tab active" data-filter="all" role="tab" aria-selected="true">Todos (6)</button>
+
+      <button type="button" class="clay-tab" data-filter="stop-motion-ia" role="tab" aria-selected="false">Stop Motion &amp; IA</button>
+
+      <button type="button" class="clay-tab" data-filter="musica-midi" role="tab" aria-selected="false">Música &amp; MIDI</button>
+
+      <button type="button" class="clay-tab" data-filter="web-educacao" role="tab" aria-selected="false">Web &amp; Educação</button>
+
+    </div>
+
+
+
+    <div class="projects-grid">
+
+      <article class="clay-card project-card" data-categories="stop-motion-ia">
+
+        <img class="logo" src="assets/logos/stop-motion.jpeg" alt="">
+
+        <div class="project-body">
+
+          <div class="project-meta"><span class="cat-pill pill-orange">Stop Motion &amp; IA</span></div>
+
+          <h3>videos-stop-motion</h3>
+
+          <p>Pipeline e plugin de produção de vídeos stop motion 3D em massinha no Blender com automação em Python e FFmpeg.</p>
+
+          <ul class="tech-list"><li>Python</li><li>Blender</li><li>FFmpeg</li><li>Stop Motion 3D</li></ul>
+
+          <div class="project-footer"><a href="https://github.com/GabrielSimaon/videos-stop-motion" target="_blank" rel="noopener noreferrer" class="clay-btn btn-sm btn-white">Ver no GitHub</a></div>
+
+        </div>
+
+      </article>
+
+
+
+      <article class="clay-card project-card" data-categories="musica-midi">
+
+        <img class="logo" src="assets/logos/aurora.jpeg" alt="">
+
+        <div class="project-body">
+
+          <div class="project-meta"><span class="cat-pill pill-blue">Música &amp; MIDI</span></div>
+
+          <h3>Aurora MIDI</h3>
+
+          <p>Player desktop offline de MIDI/KAR para Windows com letras sincronizadas, playlists VPL, mixer de 16 canais, piano ao vivo, análise de acordes, transposição e viradas de bateria.</p>
+
+          <ul class="tech-list"><li>Electron</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+
+          <div class="project-footer"><a href="https://github.com/GabrielSimaon/Aurora" target="_blank" rel="noopener noreferrer" class="clay-btn btn-sm btn-white">Ver no GitHub</a></div>
+
+        </div>
+
+      </article>
+
+
+
+      <article class="clay-card project-card" data-categories="stop-motion-ia musica-midi">
+
+        <img class="logo" src="assets/logos/mididream.jpeg" alt="">
+
+        <div class="project-body">
+
+          <div class="project-meta"><span class="cat-pill pill-wine">Stop Motion &amp; IA</span><span class="cat-pill pill-blue">Música &amp; MIDI</span></div>
+
+          <h3>MidiDream (Alpha)</h3>
+
+          <p>Conversor inteligente de áudio e YouTube para MIDI multipista e karaokê com separação de instrumentos, transcrição MIDI, análise de andamento e sincronização de letras.</p>
+
+          <ul class="tech-list"><li>Python</li><li>Streamlit</li><li>Librosa</li><li>Demucs</li><li>Whisper</li><li>Mido</li></ul>
+
+          <div class="project-footer"><a href="https://github.com/GabrielSimaon/Projeto-MidiDream" target="_blank" rel="noopener noreferrer" class="clay-btn btn-sm btn-white">Ver no GitHub</a></div>
+
+        </div>
+
+      </article>
+
+
+
+      <article class="clay-card project-card" data-categories="musica-midi">
+
+        <img class="logo" src="assets/logos/acordes.jpeg" alt="">
+
+        <div class="project-body">
+
+          <div class="project-meta"><span class="cat-pill pill-yellow">Música &amp; MIDI</span></div>
+
+          <h3>ProjetoAcordes</h3>
+
+          <p>Complemento independente para o vanBasco's Karaoke Player com acorde atual e próximo, contagem visual, diagramas de violão, teclado visual e sugestão de capotraste.</p>
+
+          <ul class="tech-list"><li>C++17</li><li>GDI+</li><li>Windows</li></ul>
+
+          <div class="project-footer"><a href="https://github.com/GabrielSimaon/ProjetoAcordes" target="_blank" rel="noopener noreferrer" class="clay-btn btn-sm btn-white">Ver no GitHub</a></div>
+
+        </div>
+
+      </article>
+
+
+
+      
+
+
+
+      <article class="clay-card project-card" data-categories="web-educacao">
+
+        <img class="logo" src="assets/logos/drogatech.jpeg" alt="">
+
+        <div class="project-body">
+
+          <div class="project-meta"><span class="cat-pill pill-blue-dark">Web &amp; Educação</span><span class="cat-pill pill-wall">Em andamento</span></div>
+
+          <h3>DROGATECH</h3>
+
+          <p>Plataforma web e catálogo digital voltado à melhoria do delivery farmacêutico, aproximando farmácias, produtos e clientes locais (desde fev. 2024).</p>
+
+          <ul class="tech-list"><li>Desenvolvimento Web</li><li>Web Design</li><li>Serviços Web</li></ul>
+
+          <div class="project-footer"><a href="https://www.linkedin.com/in/gabriel-carneiro-270008349/" target="_blank" rel="noopener noreferrer" class="clay-btn btn-sm btn-white">Ver no LinkedIn</a></div>
+
+        </div>
+
+      </article>
+
+
+
+      <article class="clay-card project-card" data-categories="stop-motion-ia musica-midi">
+
+        <img class="logo" src="assets/logos/midi-ai.jpeg" alt="">
+
+        <div class="project-body">
+
+          <div class="project-meta"><span class="cat-pill pill-steel">Stop Motion &amp; IA</span><span class="cat-pill pill-blue">Música &amp; MIDI</span></div>
+
+          <h3>Midi_AI</h3>
+
+          <p>Documentação e fluxos reutilizáveis em Markdown para orientar criação, medleys e revisão de MIDI multipista e karaokê com apoio de IA.</p>
+
+          <ul class="tech-list"><li>Markdown</li><li>IA</li><li>MIDI</li><li>Karaokê</li></ul>
+
+          <div class="project-footer"><a href="https://github.com/GabrielSimaon/Midi_AI" target="_blank" rel="noopener noreferrer" class="clay-btn btn-sm btn-white">Ver no GitHub</a></div>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </template>
+
+
+
+  <template id="modal-formacao">
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+
+        <div class="timeline-pin pin-blue" aria-hidden="true"></div>
+
+        <div class="clay-card timeline-card">
+
+          <div class="timeline-head">
+
+            <h3>IFSP — Instituto Federal de Educação, Ciência e Tecnologia de São Paulo</h3>
+
+            <span class="date-pill">mar. 2025 – dez. 2028</span>
+
+          </div>
+
+          <p class="timeline-role">Bacharelado em Ciências da Computação</p>
+
+          <p class="timeline-desc">Graduação focada em algoritmos, estruturas de dados, engenharia de software e desenvolvimento de sistemas.</p>
+
+        </div>
+
+      </div>
+
+
+
+      <div class="timeline-item">
+
+        <div class="timeline-pin pin-green" aria-hidden="true"></div>
+
+        <div class="clay-card timeline-card">
+
+          <div class="timeline-head">
+
+            <h3>ETEC — Escola Técnica Estadual de São Paulo</h3>
+
+            <span class="date-pill">fev. 2022 – dez. 2024</span>
+
+          </div>
+
+          <p class="timeline-role">Ensino Médio Integrado — Técnico em Informática</p>
+
+          <p class="timeline-desc">Formado no ensino médio integral com habilitação em Técnico em Informática, unindo desenvolvimento web, banco de dados e infraestrutura.</p>
+
+        </div>
+
+      </div>
+
+
+
+      <div class="timeline-item">
+
+        <div class="timeline-pin pin-yellow" aria-hidden="true"></div>
+
+        <div class="clay-card timeline-card">
+
+          <div class="timeline-head">
+
+            <h3>Aluno Destaque</h3>
+
+            <span class="date-pill">abr. 2021</span>
+
+          </div>
+
+          <p class="timeline-role">Reconhecimento Acadêmico</p>
+
+          <p class="timeline-desc">Aluno destaque do primeiro bimestre no 9º ano do Ensino Fundamental.</p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </template>
+
+
+
+  <template id="modal-habilidades">
+
+    <div class="skills-layout">
+
+      <div class="trays-grid">
+
+        <div class="clay-card tray-card tray-blue">
+
+          <h3>Linguagens &amp; Web</h3>
+
+          <div class="clay-chips">
+
+            <span class="clay-chip">C</span>
+
+            <span class="clay-chip">C++17</span>
+
+            <span class="clay-chip">Python</span>
+
+            <span class="clay-chip">JavaScript</span>
+
+            <span class="clay-chip">PHP</span>
+
+            <span class="clay-chip">HTML</span>
+
+            <span class="clay-chip">CSS</span>
+
+            <span class="clay-chip">MySQL</span>
+
+          </div>
+
+        </div>
+
+
+
+        <div class="clay-card tray-card tray-orange">
+
+          <h3>Ferramentas, 3D &amp; Áudio</h3>
+
+          <div class="clay-chips">
+
+            <span class="clay-chip">Electron</span>
+
+            <span class="clay-chip">Streamlit</span>
+
+            <span class="clay-chip">Blender</span>
+
+            <span class="clay-chip">FFmpeg</span>
+
+            <span class="clay-chip">Librosa</span>
+
+            <span class="clay-chip">Git &amp; GitHub</span>
+
+            <span class="clay-chip">Office 365</span>
+
+          </div>
+
+        </div>
+
+
+
+        <div class="clay-card tray-card tray-green">
+
+          <h3>Infraestrutura &amp; Soft Skills</h3>
+
+          <div class="clay-chips">
+
+            <span class="clay-chip">Hardware de Computador</span>
+
+            <span class="clay-chip">Suporte Técnico</span>
+
+            <span class="clay-chip">Solução de Problemas Técnicos</span>
+
+            <span class="clay-chip">Resolução de Problemas</span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+
+      <div class="clay-card languages-card">
+
+        <h3>Idiomas</h3>
+
+        <div class="lang-list">
+
+          <div class="lang-item">
+
+            <div class="lang-label"><strong>Português</strong><span>Nativo</span></div>
+
+            <div class="clay-meter"><span class="meter-fill fill-green" style="width: 100%"></span></div>
+
+          </div>
+
+          <div class="lang-item">
+
+            <div class="lang-label"><strong>Inglês</strong><span>Básico a Intermediário · Duolingo Score 61</span></div>
+
+            <div class="clay-meter"><span class="meter-fill fill-blue" style="width: 65%"></span></div>
+
+          </div>
+
+          <div class="lang-item">
+
+            <div class="lang-label"><strong>Espanhol</strong><span>Básico a Intermediário · Duolingo Score 60</span></div>
+
+            <div class="clay-meter"><span class="meter-fill fill-yellow" style="width: 62%"></span></div>
+
+          </div>
+
+          <div class="lang-item">
+
+            <div class="lang-label"><strong>Francês</strong><span>Básico</span></div>
+
+            <div class="clay-meter"><span class="meter-fill fill-orange" style="width: 30%"></span></div>
+
+          </div>
+
+          <div class="lang-item">
+
+            <div class="lang-label"><strong>Italiano</strong><span>Básico</span></div>
+
+            <div class="clay-meter"><span class="meter-fill fill-wine" style="width: 30%"></span></div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </template>
+
+
+
+  <template id="modal-criativo">
+
+    <div class="creative-spotlight">
+
+      <div class="creative-gallery">
+
+        <div class="scene-card"><img src="assets/cena-brasil.png" alt="Cena de stop motion Como sobreviver no Brasil"></div>
+
+        <div class="scene-card"><img src="assets/cena-obra.png" alt="Cena de stop motion Manual do Morcegamento"></div>
+
+        
+
+      </div>
+
+
+
+      <div class="creative-content">
+
+        <div class="creative-block">
+
+          <span class="cat-pill pill-orange">Stop Motion 3D</span>
+
+          <img class="logo" src="assets/logos/posso-explicar.jpeg" alt="Posso Explicar?"><h3>@possoexplicarr</h3>
+
+          <p>
+
+            Meu canal de criação de conteúdo em stop motion 3D com estética de massinha fosca — usando os bonecos e cenários que modelo e animo no Blender, cuidando do roteiro à edição final.
+
+          </p>
+
+          <a href="https://instagram.com/possoexplicarr" target="_blank" rel="noopener noreferrer" class="clay-btn btn-sm btn-orange">Ver @possoexplicarr</a>
+
+        </div>
+
+
+
+        
+
+
+
+        <div class="creative-block compact-block">
+
+          <span class="cat-pill pill-blue">Perfil Pessoal</span>
+
+          <p>No Instagram pessoal, compartilho o dia a dia entre faculdade, projetos e bastidores: <a href="https://instagram.com/gabriel_sima0" target="_blank" rel="noopener noreferrer" class="inline-link">@gabriel_sima0</a></p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </template>
+
+
+
+<template id="modal-duo">
+ <div class="duo-layout">
+  <div class="duo-gallery"><figure><a href="https://www.instagram.com/duo_gemeos/p/DPuUqDnj9pJ/" target="_blank" rel="noopener noreferrer"><img src="assets/duo-show-1.jpg" alt="Show em Caconde — Duo Gêmeos" loading="lazy"><figcaption>Show em Caconde</figcaption></a></figure><figure><a href="https://www.instagram.com/duo_gemeos/p/C9GdClHsvrB/" target="_blank" rel="noopener noreferrer"><img src="assets/duo-show-2.jpg" alt="Apresentação na Feira da Terra — Duo Gêmeos" loading="lazy"><figcaption>Apresentação na Feira da Terra</figcaption></a></figure><figure><a href="https://www.instagram.com/duo_gemeos/p/DFC_9haOKFK/" target="_blank" rel="noopener noreferrer"><img src="assets/duo-show-3.jpg" alt="Show em Divinolândia — Duo Gêmeos" loading="lazy"><figcaption>Show em Divinolândia</figcaption></a></figure><figure><a href="https://www.instagram.com/duo_gemeos/reel/DTEBcDljyqY/" target="_blank" rel="noopener noreferrer"><img src="assets/duo-show-4.jpg" alt="Voz e violão · Louca de Saudade — Duo Gêmeos" loading="lazy"><figcaption>Voz e violão · Louca de Saudade</figcaption></a></figure></div>
+  <div class="duo-description">
+   <span class="cat-pill">PROJETO MUSICAL</span>
+   <h3>Duo Gêmeos</h3>
+   <p>O <strong>Duo Gêmeos</strong> é o projeto musical que compartilho com meu irmão gêmeo, <strong>Rafael</strong>. Juntos, levamos música ao vivo para restaurantes, bares e eventos, com um repertório que passa por <strong>MPB, pop, rock e sertanejo</strong>.</p>
+   <p>Voz, violão e cajón fazem parte das nossas apresentações. No repertório, convivem músicas de artistas como Jorge &amp; Mateus, Charlie Brown Jr., Bruno Mars e R.E.M., em registros que publicamos no <strong>@duo_gemeos</strong>.</p>
+   <p>Essa experiência como cantor e instrumentista também inspira meu trabalho com tecnologia e as ferramentas que desenvolvo para músicos.</p>
+   <div class="duo-members"><a href="https://www.instagram.com/gabriel_sima0/" target="_blank" rel="noopener noreferrer">Gabriel · @gabriel_sima0</a><a href="https://www.instagram.com/rafael.simaoc/" target="_blank" rel="noopener noreferrer">Rafael · @rafael.simaoc</a></div>
+   <a href="https://www.instagram.com/duo_gemeos/" target="_blank" rel="noopener noreferrer" class="clay-btn btn-blue">Acompanhar @duo_gemeos</a>
+  </div>
+ </div>
+</template>
+
+  <template id="modal-contato">
+
+    <div class="contact-card">
+
+      <div class="contact-avatar">
+
+        <img src="assets/gabriel-foto.png" alt="Gabriel Simão Carneiro">
+
+      </div>
+
+      <span class="clay-badge badge-green">Aberto para estágio em desenvolvimento · Presencial, Híbrido ou Remoto</span>
+
+      <h3>Vamos conversar?</h3>
+
+      <p class="contact-desc">
+
+        Se você procura alguém curioso, dedicado e com base prática em programação, web e automação, me mande uma mensagem!
+
+      </p>
+
+
+
+      <div class="contact-actions">
+
+        <button type="button" class="clay-btn btn-orange" id="copyEmailBtn" data-email="gabrielsimaocarneiro08@gmail.com">
+
+          Copiar e-mail: gabrielsimaocarneiro08@gmail.com
+
+        </button>
+
+        <a href="mailto:gabrielsimaocarneiro08@gmail.com" class="clay-btn btn-white">Enviar E-mail</a>
+
+      </div>
+
+
+
+      <div class="social-links">
+
+        <a href="https://www.linkedin.com/in/gabriel-carneiro-270008349/" target="_blank" rel="noopener noreferrer" class="clay-btn btn-sm btn-blue">LinkedIn</a>
+
+        <a href="https://github.com/GabrielSimaon" target="_blank" rel="noopener noreferrer" class="clay-btn btn-sm btn-white">GitHub</a>
+
+        <a href="https://instagram.com/gabriel_sima0" target="_blank" rel="noopener noreferrer" class="clay-btn btn-sm btn-white">Instagram @gabriel_sima0</a>
+
+        <a href="https://instagram.com/possoexplicarr" target="_blank" rel="noopener noreferrer" class="clay-btn btn-sm btn-white">Criativo @possoexplicarr</a>
+<a href="https://www.instagram.com/duo_gemeos/" target="_blank" rel="noopener noreferrer" class="clay-btn btn-sm btn-white">Música @duo_gemeos</a>
+
+      </div>
+
+    </div>
+
+  </template>
+
+
+
+  <div class="clay-toast" id="toast" role="status" aria-live="polite">E-mail copiado!</div>
+
+
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
+
